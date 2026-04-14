@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webcam - EngageNet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .navbar {
+            background: #4a5568;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .navbar a:hover {
+            background: #667eea;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+            margin: 20px auto;
+        }
+        h1 {
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+        .video-box {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: start;
+            gap: 20px;
+        }
+        video, canvas {
+            max-width: 100%;
+            border-radius: 10px;
+            background: black;
+        }
+        .status-card {
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 340px;
+            text-align: left;
+        }
+        .status-card p {
+            margin: 10px 0;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 16px;
+        }
+        .status-label {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            .navbar {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                justify-content: center;
+            }
+            .video-box {
+                flex-direction: column;
+            }
+            .status-card {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/history">History</a>
+        <a href="/batch">Batch</a>
+        <a href="/visualization">Visualization</a>
+        <a href="/webcam">Webcam</a>
+    </div>
+    <div class="container">
+        <h1>Live Webcam Prediction</h1>
+        <p>Use your camera to get a live engagement prediction each time a frame is captured.</p>
+        <div class="video-box">
+            <div>
+                <video id="webcam" autoplay playsinline width="420" height="315"></video>
+                <canvas id="captureCanvas" width="224" height="224" style="display:none"></canvas>
+            </div>
+            <div class="status-card">
+                <h2>Live Prediction</h2>
+                <p class="status-label">State:</p>
+                <p id="statusText">Ready to start</p>
+                <p class="status-label">Prediction:</p>
+                <p id="predictionText">-</p>
+                <p class="status-label">Confidence:</p>
+                <p id="confidenceText">-</p>
+                <p class="status-label">Feedback:</p>
+                <p id="feedbackText">-</p>
+                <p class="status-label">What to do next:</p>
+                <p id="nextStepsText">-</p>
+                <button id="startButton">Start Webcam</button>
+                <button id="stopButton" style="margin-left: 10px;">Stop Webcam</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        const video = document.getElementById('webcam');
+        const canvas = document.getElementById('captureCanvas');
+        const statusText = document.getElementById('statusText');
+        const predictionText = document.getElementById('predictionText');
+        const confidenceText = document.getElementById('confidenceText');
+        const feedbackText = document.getElementById('feedbackText');
+        const nextStepsText = document.getElementById('nextStepsText');
+        const startButton = document.getElementById('startButton');
+        const stopButton = document.getElementById('stopButton');
+        let stream = null;
+        let captureInterval = null;
+
+        async function startWebcam() {
+            try {
+                stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+                video.srcObject = stream;
+                statusText.textContent = 'Webcam started';
+                captureInterval = setInterval(captureFrame, 2500);
+            } catch (error) {
+                statusText.textContent = 'Unable to access webcam';
+            }
+        }
+
+        function stopWebcam() {
+            if (captureInterval) {
+                clearInterval(captureInterval);
+            }
+            if (stream) {
+                stream.getTracks().forEach(track => track.stop());
+                stream = null;
+            }
+            statusText.textContent = 'Webcam stopped';
+        }
+
+        async function captureFrame() {
+            const context = canvas.getContext('2d');
+            context.drawImage(video, 0, 0, canvas.width, canvas.height);
+            const imageData = canvas.toDataURL('image/png');
+            statusText.textContent = 'Sending frame for prediction...';
+
+            try {
+                const response = await fetch('/webcam_predict', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ image: imageData })
+                });
+
+                if (!response.ok) {
+                    throw new Error('Prediction failed');
+                }
+
+                const data = await response.json();
+                predictionText.textContent = data.prediction;
+                confidenceText.textContent = `${(data.confidence * 100).toFixed(1)}%`;
+                feedbackText.textContent = data.feedback;
+                nextStepsText.textContent = data.next_steps;
+                statusText.textContent = 'Prediction updated';
+            } catch (error) {
+                statusText.textContent = 'Prediction error';
+            }
+        }
+
+        startButton.addEventListener('click', startWebcam);
+        stopButton.addEventListener('click', stopWebcam);
+    </script>
+</body>
+</html>

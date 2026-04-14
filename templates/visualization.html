@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualization - EngageNet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .navbar {
+            background: #4a5568;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .navbar a:hover {
+            background: #667eea;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+            margin: 20px auto;
+        }
+        h1 {
+            color: #4a5568;
+            margin-bottom: 30px;
+        }
+        .chart-placeholder {
+            background: #f7fafc;
+            padding: 40px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .chart-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .chart-list li {
+            margin-bottom: 20px;
+        }
+        .legend-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .legend-dot {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .bar-wrapper {
+            background: #e2e8f0;
+            border-radius: 10px;
+            height: 18px;
+            overflow: hidden;
+        }
+        .bar {
+            height: 100%;
+            border-radius: 10px;
+        }
+        .worm-graph {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            padding: 10px 0;
+        }
+        .worm-dot {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: inline-block;
+            box-shadow: 0 0 4px rgba(0,0,0,0.12);
+        }
+        .hint {
+            margin-top: 12px;
+            color: #4a5568;
+        }
+        .daily-grid {
+            display: grid;
+            gap: 8px;
+            margin-top: 20px;
+        }
+        .daily-row {
+            display: grid;
+            grid-template-columns: 1.8fr 1fr 1fr 1fr 1fr 1fr;
+            gap: 8px;
+            align-items: center;
+            padding: 8px 0;
+        }
+        .daily-header {
+            font-weight: 700;
+            border-bottom: 1px solid #cbd5e0;
+            padding-bottom: 8px;
+        }
+        .count-badge {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 6px 8px;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/history">History</a>
+        <a href="/batch">Batch</a>
+        <a href="/visualization">Visualization</a>
+    </div>
+    <div class="container">
+        <h1>Data Visualization</h1>
+        <div class="chart-placeholder">
+            <h3>Category Distribution</h3>
+            {% if stats %}
+            <ul class="chart-list">
+                {% for item in stats %}
+                <li>
+                    <div class="legend-row">
+                        <span class="legend-dot" style="background: {{ item.color }}"></span>
+                        <strong>{{ item.label }}</strong>
+                        <span>{{ item.count }}</span>
+                    </div>
+                    <div class="bar-wrapper">
+                        <div class="bar" style="width: calc({{ item.count }} * 20px); background: {{ item.color }}"></div>
+                    </div>
+                </li>
+                {% endfor %}
+            </ul>
+            {% else %}
+            <p>No data available yet. Make some predictions first!</p>
+            {% endif %}
+        </div>
+
+        <div class="chart-placeholder">
+            <h3>Worm Graph Timeline</h3>
+            {% if timeline %}
+            <div class="worm-graph">
+                {% for item in timeline %}
+                <span class="worm-dot" style="background: {{ item.color }}" title="{{ item.label }}"></span>
+                {% endfor %}
+            </div>
+            <p class="hint">Each dot represents one prediction in time, colored by category.</p>
+            {% else %}
+            <p>No timeline data yet. Make some predictions first!</p>
+            {% endif %}
+        </div>
+
+        <div class="chart-placeholder">
+            <h3>Daily Prediction Counts</h3>
+            {% if daily_counts %}
+            <div class="daily-grid">
+                <div class="daily-row daily-header">
+                    <span>Date</span>
+                    <span>Looking Away</span>
+                    <span>Bored</span>
+                    <span>Confused</span>
+                    <span>Drowsy</span>
+                    <span>Frustrated</span>
+                </div>
+                {% for row in daily_counts %}
+                <div class="daily-row">
+                    <span>{{ row.date }}</span>
+                    <span class="count-badge" style="background: #ff6b6b">{{ row['Looking Away'] }}</span>
+                    <span class="count-badge" style="background: #f6c23e">{{ row['bored'] }}</span>
+                    <span class="count-badge" style="background: #4e73df">{{ row['confused'] }}</span>
+                    <span class="count-badge" style="background: #1cc88a">{{ row['drowsy'] }}</span>
+                    <span class="count-badge" style="background: #36b9cc">{{ row['frustrated'] }}</span>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <p>No daily count data yet. Make some predictions first!</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EngageNet</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .navbar {
+            background: #4a5568;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .navbar a:hover {
+            background: #667eea;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+            margin: 20px auto;
+        }
+        h1 {
+            color: #4a5568;
+            margin-bottom: 30px;
+        }
+        .stats {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin: 20px 0;
+            gap: 16px;
+        }
+        .stat {
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 10px;
+            width: 150px;
+        }
+        .alert-box {
+            padding: 16px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        .alert-warning {
+            background: #fff3cd;
+            color: #856404;
+        }
+        .alert-info {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            .navbar {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                justify-content: center;
+            }
+            .stats {
+                flex-direction: column;
+                align-items: center;
+            }
+            .stat {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/history">History</a>
+        <a href="/batch">Batch</a>
+        <a href="/visualization">Visualization</a>
+        <a href="/webcam">Webcam</a>
+    </div>
+    <div class="container">
+        <h1>Dashboard</h1>
+        {% if alert_message %}
+        <div class="alert-box alert-warning">{{ alert_message }}</div>
+        {% endif %}
+        {% if trending_issue %}
+        <div class="alert-box alert-info">{{ trending_issue }}</div>
+        {% endif %}
+        <div class="stats">
+            <div class="stat">
+                <h3>Total Predictions</h3>
+                <p>{{ total }}</p>
+            </div>
+            <div class="stat">
+                <h3>Looking Away</h3>
+                <p>{{ looking_away }}</p>
+            </div>
+            <div class="stat">
+                <h3>Bored</h3>
+                <p>{{ bored }}</p>
+            </div>
+            <div class="stat">
+                <h3>Confused</h3>
+                <p>{{ confused }}</p>
+            </div>
+            <div class="stat">
+                <h3>Drowsy</h3>
+                <p>{{ drowsy }}</p>
+            </div>
+            <div class="stat">
+                <h3>Frustrated</h3>
+                <p>{{ frustrated }}</p>
+            </div>
+        </div>
+        <div class="stats">
+            <div class="stat">
+                <h3>Average Confidence</h3>
+                <p>{{ "%.1f"|format(avg_confidence * 100) }}%</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

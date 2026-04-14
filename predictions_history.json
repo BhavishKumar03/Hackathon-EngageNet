@@ -1,0 +1,885 @@
+[
+    {
+        "timestamp": "2026-04-14T12:51:26.183970",
+        "prediction": "bored",
+        "confidence": 0.9957829713821411,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T12:53:50.689371",
+        "prediction": "drowsy",
+        "confidence": 0.7836178541183472,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T12:56:44.952801",
+        "prediction": "frustrated",
+        "confidence": 0.616248607635498,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T13:01:15.900313",
+        "prediction": "frustrated",
+        "confidence": 0.9078639149665833,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T13:01:38.996399",
+        "prediction": "confused",
+        "confidence": 0.9999867677688599,
+        "feedback": "The student seems confused. Provide additional explanation or examples.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T13:32:36.956668",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:39.593977",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:41.558960",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:44.043849",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:46.547371",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:49.053559",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:51.542688",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:54.057160",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:32:56.556011",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:01.555014",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:04.079003",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:06.587959",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:09.082949",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:11.544020",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:14.052443",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:16.543441",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:37.145483",
+        "prediction": "Looking Away",
+        "confidence": 0.5,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T13:33:53.696147",
+        "prediction": "bored",
+        "confidence": 0.8400025367736816,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:18:38.316434",
+        "prediction": "Looking Away",
+        "confidence": 0.9590298533439636,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:18:39.835712",
+        "prediction": "Looking Away",
+        "confidence": 0.9436283707618713,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:18:42.529027",
+        "prediction": "Looking Away",
+        "confidence": 0.9939418435096741,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:18:44.833770",
+        "prediction": "Looking Away",
+        "confidence": 0.9898321628570557,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:18:47.368175",
+        "prediction": "Looking Away",
+        "confidence": 0.9926238059997559,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:18:49.809480",
+        "prediction": "Looking Away",
+        "confidence": 0.9913296699523926,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:18:52.385371",
+        "prediction": "Looking Away",
+        "confidence": 0.9896212816238403,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:18:54.848961",
+        "prediction": "Looking Away",
+        "confidence": 0.9899402260780334,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:25:15.140803",
+        "prediction": "frustrated",
+        "confidence": 0.9995591044425964,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:25:36.919876",
+        "prediction": "confused",
+        "confidence": 0.967677116394043,
+        "feedback": "The student seems confused. Provide additional explanation or examples.",
+        "next_steps": "Pause and re-teach the concept with a simple example or analogy.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:27:20.449644",
+        "prediction": "Looking Away",
+        "confidence": 0.9889193177223206,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:27:38.412782",
+        "prediction": "drowsy",
+        "confidence": 0.6730514168739319,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:29:29.995783",
+        "prediction": "Looking Away",
+        "confidence": 0.9999704360961914,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:31:18.036519",
+        "prediction": "Looking Away",
+        "confidence": 0.9707000255584717,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:20.503145",
+        "prediction": "Looking Away",
+        "confidence": 0.8456315994262695,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:23.007443",
+        "prediction": "Looking Away",
+        "confidence": 0.9102131128311157,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:25.590252",
+        "prediction": "drowsy",
+        "confidence": 0.5543956756591797,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:28.008311",
+        "prediction": "Looking Away",
+        "confidence": 0.8558990359306335,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:30.534516",
+        "prediction": "Looking Away",
+        "confidence": 0.8423628211021423,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:33.017989",
+        "prediction": "Looking Away",
+        "confidence": 0.5361404418945312,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:35.502328",
+        "prediction": "drowsy",
+        "confidence": 0.9493222236633301,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:38.007874",
+        "prediction": "drowsy",
+        "confidence": 0.704645574092865,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:40.556119",
+        "prediction": "Looking Away",
+        "confidence": 0.506991446018219,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:43.014503",
+        "prediction": "drowsy",
+        "confidence": 0.5552124381065369,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:45.530838",
+        "prediction": "drowsy",
+        "confidence": 0.6380050182342529,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:48.038049",
+        "prediction": "drowsy",
+        "confidence": 0.8366143107414246,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:50.529601",
+        "prediction": "drowsy",
+        "confidence": 0.7698367238044739,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:53.037185",
+        "prediction": "drowsy",
+        "confidence": 0.6749311089515686,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:55.545441",
+        "prediction": "drowsy",
+        "confidence": 0.6331331729888916,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:31:58.061348",
+        "prediction": "drowsy",
+        "confidence": 0.6096363067626953,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:00.524080",
+        "prediction": "Looking Away",
+        "confidence": 0.5544483065605164,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:03.051288",
+        "prediction": "Looking Away",
+        "confidence": 0.5585609674453735,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:05.593679",
+        "prediction": "drowsy",
+        "confidence": 0.4414147138595581,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:08.048983",
+        "prediction": "drowsy",
+        "confidence": 0.6077423691749573,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:10.496714",
+        "prediction": "drowsy",
+        "confidence": 0.5900715589523315,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:13.043873",
+        "prediction": "frustrated",
+        "confidence": 0.42088091373443604,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:15.542599",
+        "prediction": "drowsy",
+        "confidence": 0.46608370542526245,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:18.014028",
+        "prediction": "drowsy",
+        "confidence": 0.7624599933624268,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:20.592228",
+        "prediction": "drowsy",
+        "confidence": 0.6818382740020752,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:23.289955",
+        "prediction": "drowsy",
+        "confidence": 0.6337096691131592,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:25.744116",
+        "prediction": "Looking Away",
+        "confidence": 0.4518260657787323,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:27.996652",
+        "prediction": "drowsy",
+        "confidence": 0.4764082133769989,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:30.538483",
+        "prediction": "Looking Away",
+        "confidence": 0.5619775056838989,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:32.993068",
+        "prediction": "Looking Away",
+        "confidence": 0.5545890927314758,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:35.554420",
+        "prediction": "Looking Away",
+        "confidence": 0.44828537106513977,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:37.989423",
+        "prediction": "drowsy",
+        "confidence": 0.5171220898628235,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:40.525824",
+        "prediction": "drowsy",
+        "confidence": 0.4153498411178589,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:43.006683",
+        "prediction": "frustrated",
+        "confidence": 0.4491983652114868,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:45.540399",
+        "prediction": "Looking Away",
+        "confidence": 0.41316837072372437,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:47.991923",
+        "prediction": "Looking Away",
+        "confidence": 0.612285852432251,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:50.507505",
+        "prediction": "frustrated",
+        "confidence": 0.6913275122642517,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:53.034471",
+        "prediction": "frustrated",
+        "confidence": 0.7250761389732361,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:55.528454",
+        "prediction": "frustrated",
+        "confidence": 0.7350134253501892,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:32:58.024780",
+        "prediction": "frustrated",
+        "confidence": 0.6997767090797424,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:00.489956",
+        "prediction": "Looking Away",
+        "confidence": 0.5689101219177246,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:03.032116",
+        "prediction": "Looking Away",
+        "confidence": 0.44737568497657776,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:05.545540",
+        "prediction": "drowsy",
+        "confidence": 0.47054368257522583,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:08.026485",
+        "prediction": "drowsy",
+        "confidence": 0.6145638823509216,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:10.531558",
+        "prediction": "drowsy",
+        "confidence": 0.6558582186698914,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:13.064243",
+        "prediction": "drowsy",
+        "confidence": 0.7354811429977417,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:15.529550",
+        "prediction": "frustrated",
+        "confidence": 0.956547737121582,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:18.035269",
+        "prediction": "frustrated",
+        "confidence": 0.8543146848678589,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:20.532477",
+        "prediction": "frustrated",
+        "confidence": 0.9735228419303894,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:23.052816",
+        "prediction": "frustrated",
+        "confidence": 0.9631876945495605,
+        "feedback": "The student appears frustrated. Offer help or simplify the task.",
+        "next_steps": "Simplify the task and provide supportive guidance to reduce stress.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:25.519804",
+        "prediction": "Looking Away",
+        "confidence": 0.6080000996589661,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:28.102443",
+        "prediction": "Looking Away",
+        "confidence": 0.566946804523468,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:30.556123",
+        "prediction": "Looking Away",
+        "confidence": 0.7083063721656799,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:33.004661",
+        "prediction": "Looking Away",
+        "confidence": 0.8799477815628052,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:35.575635",
+        "prediction": "Looking Away",
+        "confidence": 0.6725733876228333,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:33:38.026252",
+        "prediction": "Looking Away",
+        "confidence": 0.7173643708229065,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:38:30.925981",
+        "prediction": "drowsy",
+        "confidence": 0.9932153224945068,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": "static\\batch_0_Test2.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T14:38:31.323159",
+        "prediction": "Looking Away",
+        "confidence": 0.9999704360961914,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": "static\\batch_1_Test1.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T14:45:18.242089",
+        "prediction": "drowsy",
+        "confidence": 0.9932153224945068,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": "static\\batch_0_Test2.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T14:45:18.526297",
+        "prediction": "Looking Away",
+        "confidence": 0.9999704360961914,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": "static\\batch_1_Test1.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T14:48:47.113146",
+        "prediction": "drowsy",
+        "confidence": 0.9932153224945068,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": "static\\batch_0_Test2.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T14:48:47.398751",
+        "prediction": "bored",
+        "confidence": 0.7661172151565552,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static\\batch_1_Test3.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T14:48:47.704673",
+        "prediction": "Looking Away",
+        "confidence": 0.9999704360961914,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": "static\\batch_2_Test1.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T14:49:13.992410",
+        "prediction": "Looking Away",
+        "confidence": 0.971302330493927,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:49:16.274851",
+        "prediction": "Looking Away",
+        "confidence": 0.5760133266448975,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:49:18.854635",
+        "prediction": "Looking Away",
+        "confidence": 0.4532160758972168,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": ""
+    },
+    {
+        "timestamp": "2026-04-14T14:50:37.063689",
+        "prediction": "bored",
+        "confidence": 0.7661172151565552,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:50:37.297079",
+        "prediction": "bored",
+        "confidence": 0.7661172151565552,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:50:37.763076",
+        "prediction": "bored",
+        "confidence": 0.7661172151565552,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T14:50:39.179371",
+        "prediction": "bored",
+        "confidence": 0.7661172151565552,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T15:05:10.167091",
+        "prediction": "bored",
+        "confidence": 0.7661172151565552,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static/uploaded_image.png"
+    },
+    {
+        "timestamp": "2026-04-14T15:06:04.900618",
+        "prediction": "drowsy",
+        "confidence": 0.9932153224945068,
+        "feedback": "The student looks drowsy. Suggest a short break or ensure they are well-rested.",
+        "next_steps": "Suggest a brief stretch break or a quick energizing activity.",
+        "image_path": "static\\batch_0_Test2.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T15:06:05.266838",
+        "prediction": "bored",
+        "confidence": 0.7661172151565552,
+        "feedback": "The student appears bored. Make the lesson more interactive or change the pace.",
+        "next_steps": "Add interactive elements or present a short challenge to re-engage the student.",
+        "image_path": "static\\batch_1_Test3.jpg"
+    },
+    {
+        "timestamp": "2026-04-14T15:06:05.617455",
+        "prediction": "Looking Away",
+        "confidence": 0.9999704360961914,
+        "feedback": "The student is looking away. Try to regain their attention by calling their name or asking a question.",
+        "next_steps": "Refocus the student with a direct question and keep lessons visually engaging.",
+        "image_path": "static\\batch_2_Test1.jpg"
+    }
+]

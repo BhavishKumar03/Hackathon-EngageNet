@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batch - EngageNet</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .navbar {
+            background: #4a5568;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .navbar a:hover {
+            background: #667eea;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            max-width: 900px;
+            width: 100%;
+            margin: 20px auto;
+        }
+        h1 {
+            color: #4a5568;
+            margin-bottom: 30px;
+        }
+        .upload-area {
+            border: 2px dashed #cbd5e0;
+            border-radius: 10px;
+            padding: 40px;
+            margin: 20px 0;
+            transition: border-color 0.3s;
+        }
+        .upload-area:hover {
+            border-color: #667eea;
+        }
+        input[type="file"] {
+            margin: 10px 0;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #5a67d8;
+        }
+        .results {
+            margin-top: 30px;
+            text-align: left;
+        }
+        .result-item {
+            background: #f7fafc;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+        .result-item.error {
+            border-left-color: #f56565;
+            background: #fff5f5;
+        }
+        .error-text {
+            color: #c53030;
+        }
+        .success-text {
+            color: #2f855a;
+        }
+        .conclusion-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+        .conclusion-box h3 {
+            margin-top: 0;
+            font-size: 20px;
+        }
+        .conclusion-box p {
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+        .chart-container {
+            position: relative;
+            height: 400px;
+            margin: 30px 0;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background: #f7fafc;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border-top: 4px solid #667eea;
+        }
+        .stat-card.looking-away {
+            border-top-color: #ff6b6b;
+        }
+        .stat-card.bored {
+            border-top-color: #f6c23e;
+        }
+        .stat-card.confused {
+            border-top-color: #4e73df;
+        }
+        .stat-card.drowsy {
+            border-top-color: #1cc88a;
+        }
+        .stat-card.frustrated {
+            border-top-color: #36b9cc;
+        }
+        .stat-card h4 {
+            margin: 0 0 10px 0;
+            color: #4a5568;
+            font-size: 14px;
+        }
+        .stat-card .count {
+            font-size: 28px;
+            font-weight: bold;
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/history">History</a>
+        <a href="/batch">Batch</a>
+        <a href="/visualization">Visualization</a>
+        <a href="/webcam">Webcam</a>
+    </div>
+    <div class="container">
+        <h1>Batch Prediction</h1>
+        <p>Upload multiple images for batch processing and analysis.</p>
+        <div class="upload-area">
+            <form method="POST" enctype="multipart/form-data">
+                <input type="file" name="files" multiple accept="image/*" required>
+                <br>
+                <button type="submit">Process Batch</button>
+            </form>
+        </div>
+        
+        {% if results %}
+            {% if conclusion %}
+            <div class="conclusion-box">
+                <h3>Analysis Conclusion</h3>
+                <p>{{ conclusion }}</p>
+            </div>
+            {% endif %}
+            
+            {% if stats and stats|length > 0 and stats.values()|sum > 0 %}
+            <h2>Predicted Distribution</h2>
+            
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                {% for category, count in stats.items() %}
+                    {% if count > 0 %}
+                    <div class="stat-card {{ category|replace(' ', '-')|lower }}">
+                        <h4>{{ category }}</h4>
+                        <div class="count">{{ count }}</div>
+                    </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+            
+            <!-- Chart -->
+            <div class="chart-container">
+                <canvas id="batchChart"></canvas>
+            </div>
+            
+            <script>
+                const ctx = document.getElementById('batchChart').getContext('2d');
+                const stats = {
+                    {% for category, count in stats.items() %}
+                        '{{ category }}': {{ count }},
+                    {% endfor %}
+                };
+                
+                const colors = {
+                    'Looking Away': '#ff6b6b',
+                    'bored': '#f6c23e',
+                    'confused': '#4e73df',
+                    'drowsy': '#1cc88a',
+                    'frustrated': '#36b9cc'
+                };
+                
+                const categories = Object.keys(stats);
+                const values = Object.values(stats);
+                const chartColors = categories.map(cat => colors[cat] || '#888888');
+                
+                new Chart(ctx, {
+                    type: 'bar',
+                    data: {
+                        labels: categories,
+                        datasets: [{
+                            label: 'Engagement State Distribution',
+                            data: values,
+                            backgroundColor: chartColors,
+                            borderColor: chartColors,
+                            borderWidth: 2,
+                            borderRadius: 5
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    stepSize: 1
+                                }
+                            }
+                        }
+                    }
+                });
+            </script>
+            {% endif %}
+            
+            <h2>Individual Results ({{ results|length }} files processed)</h2>
+            {% for result in results %}
+                {% if result.error %}
+                <div class="result-item error">
+                    <strong>{{ result.filename }}</strong>
+                    <p class="error-text">Error: {{ result.error }}</p>
+                </div>
+                {% else %}
+                <div class="result-item">
+                    <strong>{{ result.filename }}</strong>
+                    <p><strong>Prediction:</strong> <span class="success-text">{{ result.prediction }}</span></p>
+                    <p><strong>Confidence:</strong> {{ "%.1f"|format(result.confidence * 100) }}%</p>
+                    <p><strong>Feedback:</strong> {{ result.feedback }}</p>
+                    <p><strong>Next Steps:</strong> {{ result.next_steps }}</p>
+                </div>
+                {% endif %}
+            {% endfor %}
+        {% elif error %}
+        <p style="color: red;">{{ error }}</p>
+        {% else %}
+        <p>Upload multiple images to batch process them and see the analysis results.</p>
+        {% endif %}
+    </div>
+</body>
+</html>

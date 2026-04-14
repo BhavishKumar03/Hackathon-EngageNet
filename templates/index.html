@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngageNet - Student Engagement Predictor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        .navbar {
+            background: #4a5568;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .navbar a:hover {
+            background: #667eea;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            margin: 20px auto;
+        }
+        h1 {
+            color: #4a5568;
+            margin-bottom: 30px;
+        }
+        .upload-area {
+            border: 2px dashed #cbd5e0;
+            border-radius: 10px;
+            padding: 40px;
+            margin: 20px 0;
+            transition: border-color 0.3s;
+        }
+        .upload-area:hover {
+            border-color: #667eea;
+        }
+        input[type="file"] {
+            margin: 10px 0;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #5a67d8;
+        }
+        .result {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .engaged {
+            background: #c6f6d5;
+            color: #22543d;
+        }
+        .not-engaged {
+            background: #fed7d7;
+            color: #742a2a;
+        }
+        img {
+            max-width: 300px;
+            max-height: 300px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            .navbar {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 8px;
+                justify-content: center;
+            }
+            .navbar a {
+                margin: 5px;
+                padding: 8px 12px;
+            }
+            .upload-area {
+                padding: 25px;
+            }
+            .stats, .chart-placeholder {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/history">History</a>
+        <a href="/batch">Batch</a>
+        <a href="/visualization">Visualization</a>
+        <a href="/webcam">Webcam</a>
+    </div>
+    <div class="container">
+        <h1>🤖 EngageNet</h1>
+        <p>Upload a student image to predict engagement level</p>
+        
+        <form method="POST" enctype="multipart/form-data">
+            <div class="upload-area">
+                <input type="file" name="file" accept="image/*" required>
+                <br><br>
+                <button type="submit">Predict Engagement</button>
+            </div>
+        </form>
+        
+        {% if prediction %}
+        <div class="result">
+            <h2>Prediction: {{ prediction }}</h2>
+            <p>Confidence: {{ "%.2f"|format(confidence * 100) }}%</p>
+            {% if feedback %}
+            <p><strong>Feedback:</strong> {{ feedback }}</p>
+            {% endif %}
+            {% if next_steps %}
+            <p><strong>What to do next:</strong> {{ next_steps }}</p>
+            {% endif %}
+        </div>
+        {% endif %}
+        
+        {% if image_url %}
+        <img src="{{ image_url }}" alt="Uploaded Image">
+        {% endif %}
+    </div>
+</body>
+</html>
